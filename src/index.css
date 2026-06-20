@@ -1,0 +1,75 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+}
+
+.users{
+  margin: 20px;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.users h2{
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.user-preview {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.user-preview:hover {
+  background-color: #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-preview h2 {
+  font-size: 20px;
+  color: #f1356d;
+  margin-bottom: 8px;
+}
+
+.user-preview a{
+  text-decoration: none;
+}
+
+.user-details h2{
+  font-size: 20px;
+  color: #f1356d;
+  margin-bottom: 8px;
+
+}
+
+.user{
+  margin: 20px;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-details p{
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.user-details div{
+  margin-top: 20px 0;
+}
+
+.user-details button {
+  background: #f1356d;
+  color: #fff;
+  border: 0;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
